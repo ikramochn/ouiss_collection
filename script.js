@@ -1,5 +1,5 @@
 // حطي رقم الواتساب هنا بالصيغة الدولية، مثال: 213550000000
-const WHATSAPP_NUMBER = "213XXXXXXXXX";
+const WHATSAPP_NUMBER = "213794606730";
 
 document.getElementById("f").addEventListener("submit", function (e) {
   e.preventDefault();
